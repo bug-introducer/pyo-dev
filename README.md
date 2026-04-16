@@ -61,7 +61,6 @@ python manage.py runserver
 Each module has two folders:
 
 - `exercises/` — Files with TODO comments for you to fill in. This is where you do your work.
-- `solutions/` — Complete working implementations. Check these **only after** you have attempted the exercises yourself.
 
 The best way to learn is to struggle with the TODOs first. Getting stuck is part of the process. Use the HINT comments to guide you before looking at solutions.
 
